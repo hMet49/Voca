@@ -1,0 +1,6 @@
+{
+  "name": "Voca",
+  "description": "Premium, minimal ve eğlenceli İngilizce kelime kartları ve test öğrenme uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
